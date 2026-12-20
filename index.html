@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0a110b" />
+  <meta name="description" content="Set up and run Minecraft servers on your own Windows PC or Android device with OWNSERVERS." />
+  <meta property="og:title" content="OWNSERVERS — keep the server on your machine" />
+  <meta property="og:description" content="Choose the engine, set the memory, manage your world, and invite friends with a Playit.gg tunnel." />
+  <meta property="og:image" content="assets/overview.png" />
+  <title>OWNSERVERS — Keep the server on your machine</title>
+  <link rel="icon" href="assets/ownservers-icon.png" />
+  <link rel="preload" as="image" href="assets/overview.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&family=Nunito+Sans:wght@400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="masthead" id="top">
+    <a class="brand" href="#top" aria-label="OWNSERVERS home"><span class="brand-mark"><img src="assets/ownservers-icon.png" alt="" /></span><span>OWNSERVERS</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#app">The app</a><a href="#files">Your files</a><a href="#network">Joining friends</a><a href="#compare">Compare</a><a href="#faq">Questions</a>
+    </nav>
+    <a class="nav-cta" href="#downloads">Downloads <span>↘</span></a>
+    <span class="page-progress" aria-hidden="true"><span></span></span>
+  </header>
+
+  <main>
+    <section class="hero page-width">
+      <div class="hero-copy reveal">
+        <p class="kicker"><span class="kicker-rule"></span> MINECRAFT SERVER CONTROL · WINDOWS + ANDROID</p>
+        <h1>Keep the server<br />on <em>your machine.</em></h1>
+        <p class="hero-lede">Pick Paper, Fabric, Purpur or vanilla. Choose how much RAM to give it. Manage the world, the add-ons and the console from one place.</p>
+        <div class="hero-actions"><a class="button button-lime" href="#app">See the app <span>↓</span></a><a class="quiet-link" href="#network">How friends join <span>↗</span></a></div>
+        <div class="hero-ledger"><span>01</span><p>Runs on hardware you own.<br />The server stays there, too.</p></div>
+      </div>
+      <figure class="hero-product reveal">
+        <div class="screenshot-head"><span><i></i><i></i><i></i> &nbsp; OWNSERVERS</span><span>OVERVIEW / 01</span></div>
+        <img src="assets/overview.png" alt="The OWNSERVERS overview with local server cards, memory use, and controls" />
+        <figcaption><span>THE OVERVIEW</span><span>Live state from the desktop app</span></figcaption>
+        <span class="image-index">01</span>
+      </figure>
+      <span class="hero-side-note">YOUR WORLDS STAY LOCAL<br />YOUR SETUP IS YOURS</span>
+    </section>
+
+    <section class="intro-strip page-width reveal" id="app">
+      <p class="section-label">WHAT IT DOES</p>
+      <div><h2>All the controls.<br /><em>None of the guesswork.</em></h2><p>Create an instance, check its state, open the console or change a setting without hunting through folders and command windows.</p></div>
+    </section>
+
+    <section class="server-workbench page-width">
+      <div class="workbench-copy reveal">
+        <p class="section-label">01 — SERVERS</p>
+        <h2>Pick an engine.<br />Keep an eye on it.</h2>
+        <p>Choose a supported Minecraft version and server type. Set the heap before first start. From the server list you can start, stop or open an instance.</p>
+        <ul class="engine-list"><li>Paper <span>plugins</span></li><li>Fabric <span>mods</span></li><li>Purpur <span>plugins</span></li><li>Vanilla <span>unmodified</span></li></ul>
+      </div>
+      <figure class="server-shot reveal"><img src="assets/servers.png" alt="OWNSERVERS list of local server instances with engine, memory, port and controls" /><figcaption><span>MY SERVERS</span><span>Version · RAM · Port · State</span></figcaption></figure>
+    </section>
+
+    <section class="files-section page-width" id="files">
+      <div class="files-head reveal"><p class="section-label">02 — YOUR DATA</p><h2>Worlds are files.<br /><em>They stay on your drive.</em></h2></div>
+      <div class="files-body reveal">
+        <p>Each server has its own folder. Worlds, properties, logs, plugins and mods live alongside that instance. Back up a world before an engine switch; restore it if you need to roll back.</p>
+        <div class="path-note"><span>EXAMPLE SERVER FOLDER</span><code>D:\ownservers-antigravityedition\data\servers\your-world\</code><span class="path-tree">worlds\ &nbsp; server.properties &nbsp; plugins\ &nbsp; logs\</span></div>
+      </div>
+    </section>
+
+    <section class="console-section">
+      <div class="console-layout page-width">
+        <figure class="console-shot reveal"><div class="console-label"><span>SERVER DETAIL</span><span>03 / CONSOLE</span></div><img src="assets/console.png" alt="OWNSERVERS server detail and live console view" /><figcaption>Commands in. Server output here.</figcaption></figure>
+        <div class="console-copy reveal"><p class="section-label">03 — THE CONSOLE</p><h2>See what it’s doing.<br /><em>Send a command.</em></h2><p>Follow startup and server logs, filter by level, then send commands from the same screen. Properties and player controls are a tab away.</p></div>
+      </div>
+    </section>
+
+    <section class="network-section page-width" id="network">
+      <div class="network-heading reveal"><p class="section-label">04 — LET THEM IN</p><h2>Same Wi-Fi is easy.<br /><em>Friends farther away can join, too.</em></h2><p>OWNSERVERS can start a Playit.gg tunnel and show you the address to share. Link the agent to your Playit account when prompted; then keep the tunnel running with the server.</p></div>
+      <div class="network-details reveal">
+        <div class="tunnel-graphic" aria-hidden="true">
+          <svg viewBox="0 0 520 102" role="presentation">
+            <path class="tunnel-track" d="M66 47 C116 8 183 8 229 47 S329 86 376 47 S430 8 464 47" />
+            <path class="tunnel-packets" d="M66 47 C116 8 183 8 229 47 S329 86 376 47 S430 8 464 47" />
+            <g class="tunnel-computer">
+              <rect x="35" y="31" width="38" height="31" rx="3" />
+              <path d="M42 40h14M42 47h21M42 54h17" />
+              <text x="54" y="84">YOUR PC</text>
+            </g>
+            <g class="tunnel-relay">
+              <circle class="tunnel-relay-pulse" cx="260" cy="47" r="21" />
+              <circle class="tunnel-relay-core" cx="260" cy="47" r="14" />
+              <path d="M253 47h14M260 40v14" />
+              <text x="260" y="84">PLAYIT</text>
+            </g>
+            <g class="tunnel-friends">
+              <circle cx="466" cy="47" r="14" />
+              <circle cx="466" cy="43" r="4" />
+              <path d="M458 55c1-6 15-6 16 0" />
+              <text x="466" y="84">FRIENDS</text>
+            </g>
+          </svg>
+        </div>
+        <div class="route-row"><span class="route-number">A</span><div><h3>On your network</h3><p>Share the computer’s LAN address and server port.</p></div><span class="route-kind">DIRECT</span></div>
+        <div class="route-row"><span class="route-number">B</span><div><h3>Outside your network</h3><p>Start the Playit.gg tunnel and share its public address. Your PC and server need to stay on.</p></div><span class="route-kind route-live">PLAYIT.GG</span></div>
+        <div class="route-row"><span class="route-number">C</span><div><h3>Fabric or NeoForge</h3><p>OWNSERVERS can try e4mc first, then fall back to the Playit.gg tunnel when needed.</p></div><span class="route-kind">AUTO</span></div>
+        <p class="network-note">Playit.gg account linking and tunnel limits are managed by Playit.gg. <a href="https://playit.gg/" target="_blank" rel="noreferrer">Playit.gg details ↗</a></p>
+      </div>
+    </section>
+
+    <section class="compare-section page-width" id="compare">
+      <div class="compare-heading reveal">
+        <p class="section-label">05 — OTHER WAYS TO HOST</p>
+        <h2>Same game.<br /><em>Different jobs.</em></h2>
+        <p>Some tools manage a full server. Others provide hosting or a tunnel for something you already run. Here’s what each one does.</p>
+      </div>
+      <div class="compare-workbench reveal">
+        <div class="compare-topline"><span>FEATURE SNAPSHOT</span><span>✓ INCLUDED &nbsp; ◐ PARTIAL &nbsp; × NOT INCLUDED</span></div>
+        <div class="compare-scroll" tabindex="0" aria-label="Scrollable feature comparison">
+          <table class="compare-table">
+            <thead><tr>
+              <th scope="col" class="feature-col">WHAT YOU NEED</th>
+              <th scope="col" class="own-col">OWNSERVERS</th>
+              <th scope="col"><a href="https://support.squidservers.com/getting-started/what-is-squidservers/" target="_blank" rel="noreferrer">SquidServers ↗</a></th>
+              <th scope="col"><a href="https://support.aternos.org/en/1023-create-a-free-minecraft-server" target="_blank" rel="noreferrer">Aternos ↗</a></th>
+              <th scope="col"><a href="https://cubecoders.com/AMP" target="_blank" rel="noreferrer">AMP ↗</a></th>
+              <th scope="col"><a href="https://modrinth.com/modpack/e4mc" target="_blank" rel="noreferrer">e4mc ↗</a></th>
+              <th scope="col"><a href="https://playit.gg/" target="_blank" rel="noreferrer">Playit.gg ↗</a></th>
+            </tr></thead>
+            <tbody>
+              <tr><th scope="row">Creates and manages a server</th><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-no" aria-label="Not included">×</span></td><td><span class="mark mark-no" aria-label="Not included">×</span></td></tr>
+              <tr><th scope="row">Runs the server on your hardware</th><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-no" aria-label="Not included">×</span></td><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-partial" aria-label="Partial">◐</span></td><td><span class="mark mark-partial" aria-label="Partial">◐</span></td></tr>
+              <tr><th scope="row">Lets you choose server RAM</th><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-no" aria-label="Not included">×</span></td><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-no" aria-label="Not included">×</span></td><td><span class="mark mark-no" aria-label="Not included">×</span></td></tr>
+              <tr><th scope="row">Provides a way for friends to join remotely</th><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-partial" aria-label="Partial">◐</span></td><td><span class="mark mark-yes" aria-label="Included">✓</span></td><td><span class="mark mark-yes" aria-label="Included">✓</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="compare-foot"><p><span class="mark mark-partial" aria-hidden="true">◐</span> Partial means the feature needs outside setup or only covers part of the job. OWNSERVERS and SquidServers both integrate Playit.gg tunneling; link a Playit account and keep the tunnel running.</p><p>Product roles and published features checked against each linked product page. This is a feature-scope guide, not a rating.</p></div>
+      </div>
+    </section>
+
+    <section class="downloads page-width" id="downloads">
+      <div class="downloads-copy reveal"><p class="section-label">GET OWNSERVERS</p><h2>Take it<br /><em>for a spin.</em></h2><p>Choose the Windows installer or portable build. The Android APK will be added when it’s ready.</p></div>
+      <div class="release-list reveal">
+        <div class="release-row"><span class="release-os">WINDOWS</span><span>Setup installer</span><a class="release-download" href="https://github.com/impurplee/Ownservers/releases/download/idk/OWNSERVERS.Antigravity.Edition-1.0.0-x64.exe">Download <span>↘</span></a></div>
+        <div class="release-row"><span class="release-os">WINDOWS</span><span>Portable app</span><a class="release-download" href="https://github.com/impurplee/Ownservers/releases/download/idk/OWNSERVERS-Antigravity-1.0.0-Portable.exe">Download <span>↘</span></a></div>
+        <div class="release-row"><span class="release-os">ANDROID</span><span>ARM64 APK</span><button disabled>Link pending</button></div>
+        <p>Downloads open from GitHub Releases.</p>
+      </div>
+    </section>
+
+    <section class="faq page-width" id="faq">
+      <div class="faq-heading reveal"><p class="section-label">A FEW STRAIGHT ANSWERS</p><h2>Before you<br /><em>start a world.</em></h2></div>
+      <div class="faq-list reveal">
+        <details><summary>Is this rented hosting?<span>+</span></summary><p>No. The app runs the server on your PC or Android device. It goes offline when that device or server process stops.</p></details>
+        <details><summary>Can my friends join from outside my Wi-Fi?<span>+</span></summary><p>Yes. Start the Playit.gg tunnel in OWNSERVERS, link the agent to your account if prompted, and share the public address it gives you. Keep the device and tunnel running.</p></details>
+        <details><summary>Do I still need to configure my router?<span>+</span></summary><p>Not when the Playit.gg tunnel is connected. Direct port forwarding is another option on networks and routers that allow it.</p></details>
+        <details><summary>Can I use mods and plugins?<span>+</span></summary><p>Yes. Use an engine that supports the add-on and match it to the Minecraft and loader versions on your server.</p></details>
+        <details><summary>Does OWNSERVERS cost a monthly fee?<span>+</span></summary><p>OWNSERVERS is a local server manager, not a rental plan. Playit.gg account features and limits are set by Playit.gg.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer page-width"><a class="brand" href="#top"><span class="brand-mark"><img src="assets/ownservers-icon.png" alt="" /></span><span>OWNSERVERS</span></a><p>Made for the person running the server.</p><a class="footer-up" href="#top">Back to top ↑</a><small>Minecraft is a trademark of Mojang Studios. OWNSERVERS is not affiliated with Mojang or Microsoft.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
